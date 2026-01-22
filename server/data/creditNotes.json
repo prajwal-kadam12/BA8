@@ -1,0 +1,662 @@
+{
+  "creditNotes": [
+    {
+      "id": "1769061611832",
+      "creditNoteNumber": "CN-00020",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "customerId": "18",
+      "customerName": "Tom Freddy",
+      "invoiceId": "1769061348023",
+      "invoiceNumber": "INV-00049",
+      "reason": "sales_return",
+      "salesperson": "Sujay",
+      "subject": "Credit Note for Invoice #INV-00049",
+      "billingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "0.262079200415814",
+          "name": "mouse",
+          "description": "best price",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 2000,
+          "discount": 300,
+          "discountType": "flat",
+          "tax": 18,
+          "taxName": "GST18",
+          "amount": 2006
+        }
+      ],
+      "subTotal": 1700,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 153,
+      "sgst": 153,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2006,
+      "creditsRemaining": 0,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "CLOSED",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T06:00:11.832Z",
+      "updatedAt": "2026-01-22T06:00:11.832Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T06:00:11.832Z",
+          "action": "created",
+          "description": "Credit Note created for ₹2,006",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-22T07:54:56.716Z",
+          "action": "credits_applied",
+          "description": "₹2,006 applied to Invoice INV-00051",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769061036292",
+      "creditNoteNumber": "CN-00019",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "invoiceId": "1768898686279",
+      "invoiceNumber": "INV-00046",
+      "reason": "sales_return",
+      "salesperson": "",
+      "subject": "Credit Note for Invoice #INV-00046",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "1768892642231",
+          "name": "mouse",
+          "description": "best price",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 12,
+          "taxName": "GST12",
+          "amount": 2000
+        }
+      ],
+      "subTotal": 2000,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 120,
+      "sgst": 120,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2240,
+      "creditsRemaining": 2240,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "OPEN",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T05:50:36.292Z",
+      "updatedAt": "2026-01-22T05:50:36.292Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T05:50:36.292Z",
+          "action": "created",
+          "description": "Credit Note created for ₹2,240",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769056382353",
+      "creditNoteNumber": "CN-00018",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "invoiceId": "1768971800406",
+      "invoiceNumber": "INV-00047",
+      "reason": "sales_return",
+      "salesperson": "",
+      "subject": "Credit Note for Invoice #INV-00047",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "0.13422074240325066",
+          "name": "Keyboard",
+          "description": "keyboard at 3k",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 498,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 12,
+          "taxName": "GST12",
+          "amount": 557.76
+        }
+      ],
+      "subTotal": 498,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 29.88,
+      "sgst": 29.88,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 557.76,
+      "creditsRemaining": 557.76,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "OPEN",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T04:33:02.352Z",
+      "updatedAt": "2026-01-22T04:33:02.352Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T04:33:02.352Z",
+          "action": "created",
+          "description": "Credit Note created for ₹557.76",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1768997429200",
+      "creditNoteNumber": "CN-00017",
+      "referenceNumber": "",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "invoiceId": "1768986675840",
+      "invoiceNumber": "INV-00048",
+      "reason": "sales_return",
+      "salesperson": "Sujay",
+      "subject": "Credit Note for Invoice #INV-00048",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "0.1222970440863893",
+          "name": "mouse",
+          "description": "best price",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 3600,
+          "taxName": "GST18",
+          "amount": 2000
+        }
+      ],
+      "subTotal": 2000,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2000,
+      "creditsRemaining": 2000,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "OPEN",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-21T12:10:29.200Z",
+      "updatedAt": "2026-01-21T12:10:29.200Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T12:10:29.200Z",
+          "action": "created",
+          "description": "Credit Note created for ₹2,000",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1768997349290",
+      "creditNoteNumber": "CN-00016",
+      "referenceNumber": "",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "invoiceId": "1768971800406",
+      "invoiceNumber": "INV-00047",
+      "reason": "sales_return",
+      "salesperson": "Sujay",
+      "subject": "Credit Note for Invoice #INV-00047",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "0.13422074240325066",
+          "name": "Keyboard",
+          "description": "keyboard at 3k",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 3000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 360,
+          "taxName": "GST12",
+          "amount": 3360
+        }
+      ],
+      "subTotal": 3360,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 3360,
+      "creditsRemaining": 3360,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "OPEN",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-21T12:09:09.290Z",
+      "updatedAt": "2026-01-21T12:09:09.290Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T12:09:09.290Z",
+          "action": "created",
+          "description": "Credit Note created for ₹3,360",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768971918695",
+      "creditNoteNumber": "CN-00015",
+      "referenceNumber": "72",
+      "date": "2026-01-21T05:05:00.000Z",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 72",
+      "items": [
+        {
+          "id": "item-1768971918695",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 72",
+          "quantity": 1,
+          "rate": 5000,
+          "amount": 5000,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 5000,
+      "total": 5000,
+      "creditsRemaining": 5000,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T05:05:18.683Z",
+      "updatedAt": "2026-01-21T05:05:18.683Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T05:05:18.683Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 72",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768971887519",
+      "creditNoteNumber": "CN-00014",
+      "referenceNumber": "71",
+      "date": "2026-01-21T05:04:00.000Z",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 71",
+      "items": [
+        {
+          "id": "item-1768971887519",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 71",
+          "quantity": 1,
+          "rate": 640,
+          "amount": 640,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 640,
+      "total": 640,
+      "creditsRemaining": 640,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T05:04:47.512Z",
+      "updatedAt": "2026-01-21T05:04:47.512Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T05:04:47.512Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 71",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768971712946",
+      "creditNoteNumber": "CN-00013",
+      "referenceNumber": "70",
+      "date": "2026-01-21T05:01:00.000Z",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 70",
+      "items": [
+        {
+          "id": "item-1768971712946",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 70",
+          "quantity": 1,
+          "rate": 12345,
+          "amount": 12345,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 12345,
+      "total": 12345,
+      "creditsRemaining": 12345,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T05:01:52.914Z",
+      "updatedAt": "2026-01-21T05:01:52.914Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T05:01:52.914Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 70",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768971076979",
+      "creditNoteNumber": "CN-00012",
+      "referenceNumber": "69",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 69",
+      "items": [
+        {
+          "id": "item-1768971076979",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 69",
+          "quantity": 1,
+          "rate": 1000,
+          "amount": 1000,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 1000,
+      "total": 1000,
+      "creditsRemaining": 1000,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T04:51:16.963Z",
+      "updatedAt": "2026-01-21T04:51:16.963Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T04:51:16.963Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 69",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768970922823",
+      "creditNoteNumber": "CN-00011",
+      "referenceNumber": "68",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 68",
+      "items": [
+        {
+          "id": "item-1768970922823",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 68",
+          "quantity": 1,
+          "rate": 6000,
+          "amount": 6000,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 6000,
+      "total": 6000,
+      "creditsRemaining": 6000,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T04:48:42.755Z",
+      "updatedAt": "2026-01-21T04:48:42.755Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T04:48:42.755Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 68",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768969197475",
+      "creditNoteNumber": "CN-00010",
+      "referenceNumber": "66",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 66",
+      "items": [
+        {
+          "id": "item-1768969197475",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 66",
+          "quantity": 1,
+          "rate": 500,
+          "amount": 500,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 500,
+      "total": 500,
+      "creditsRemaining": 500,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T04:19:57.471Z",
+      "updatedAt": "2026-01-21T04:19:57.471Z",
+      "createdBy": "System",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T04:19:57.471Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 66",
+          "user": "System"
+        }
+      ]
+    },
+    {
+      "id": "acn-1768969168721",
+      "creditNoteNumber": "CN-00009",
+      "referenceNumber": "65",
+      "date": "2026-01-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "reason": "Excess payment received",
+      "subject": "Credit for overpayment - 65",
+      "items": [
+        {
+          "id": "item-1768969168721",
+          "name": "Excess Payment",
+          "description": "Unallocated amount from payment 65",
+          "quantity": 1,
+          "rate": 1000,
+          "amount": 1000,
+          "tax": 0,
+          "taxName": "GST0"
+        }
+      ],
+      "subTotal": 1000,
+      "total": 1000,
+      "creditsRemaining": 1000,
+      "status": "OPEN",
+      "createdAt": "2026-01-21T04:19:28.711Z",
+      "updatedAt": "2026-01-21T04:19:28.711Z",
+      "createdBy": "System",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T04:19:28.711Z",
+          "action": "created",
+          "description": "Auto-generated Credit Note for excess payment 65",
+          "user": "System"
+        }
+      ]
+    },
+    {
+      "id": "1768900686549",
+      "creditNoteNumber": "CN-00008",
+      "referenceNumber": "",
+      "date": "2026-01-20",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "invoiceId": "",
+      "invoiceNumber": "",
+      "reason": "post_sale_discount",
+      "salesperson": "",
+      "subject": "",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "gstin": "27AAGCA4900Q1ZE",
+      "placeOfSupply": "27 - Maharashtra",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "1768892642231",
+          "name": "mouse",
+          "description": "best price",
+          "account": "sales",
+          "quantity": 1,
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 0,
+          "taxName": "none",
+          "amount": 2000
+        }
+      ],
+      "subTotal": 2000,
+      "shippingCharges": 0,
+      "tdsType": "TDS",
+      "tdsAmount": 0,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2000,
+      "creditsRemaining": 2000,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "OPEN",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-20T09:18:06.549Z",
+      "updatedAt": "2026-01-20T09:18:06.549Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-20T09:18:06.549Z",
+          "action": "created",
+          "description": "Credit Note created for ₹2,000",
+          "user": "Admin User"
+        }
+      ]
+    }
+  ],
+  "nextCreditNoteNumber": 21
+}

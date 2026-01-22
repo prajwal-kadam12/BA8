@@ -1,0 +1,113 @@
+{
+  "customers": [
+    {
+      "id": "17",
+      "name": "Jagtap pvrt limited",
+      "displayName": "Jagtap pvrt limited",
+      "companyName": "Jagtap pvrt limited",
+      "email": "shivamjagtap@gmail.com",
+      "phone": "8379090024",
+      "workPhone": "8379090024",
+      "mobile": "8379090022",
+      "gstTreatment": "Registered Business - Regular",
+      "gstin": "27AAGCA4900Q1ZE",
+      "receivables": "0.00",
+      "avatar": "JA",
+      "pan": "ABCDE1234F",
+      "customerType": "business",
+      "status": "active",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "currency": "INR",
+      "paymentTerms": "net_15",
+      "placeOfSupply": "27 - Maharashtra",
+      "taxPreference": "taxable",
+      "exemptionReason": "",
+      "portalStatus": "disabled",
+      "contactPersons": [
+        {
+          "salutation": "mr",
+          "firstName": "shivam",
+          "lastName": "jagtap",
+          "email": "shivam@gmail.com",
+          "workPhone": "73735335889",
+          "mobile": ""
+        }
+      ],
+      "communicationPreferences": {
+        "invoiceReminders": false,
+        "recurringInvoiceAutoEmail": false,
+        "paymentReceipts": false,
+        "portalNotifications": false
+      },
+      "createdAt": "2026-01-20T07:14:55.865Z"
+    },
+    {
+      "id": "18",
+      "name": "Tom Freddy",
+      "displayName": "Tom Freddy",
+      "companyName": "Freddy BIlling",
+      "email": "tomfreddy@gmail.com",
+      "phone": "09899123410",
+      "workPhone": "09899123410",
+      "mobile": "",
+      "gstTreatment": "unregistered_business",
+      "gstin": "27AAGCA4900Q1ZE",
+      "receivables": "0.00",
+      "avatar": "TO",
+      "pan": "ABCDE1234F",
+      "customerType": "business",
+      "status": "active",
+      "billingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "currency": "INR",
+      "paymentTerms": "due_on_receipt",
+      "placeOfSupply": "27 - Maharashtra",
+      "taxPreference": "taxable",
+      "exemptionReason": "",
+      "portalStatus": "disabled",
+      "contactPersons": [
+        {
+          "salutation": "mr",
+          "firstName": "Carl",
+          "lastName": "Magnon",
+          "email": "carl@gmail.com",
+          "workPhone": "9999123434",
+          "mobile": ""
+        }
+      ],
+      "communicationPreferences": {
+        "invoiceReminders": false,
+        "recurringInvoiceAutoEmail": false,
+        "paymentReceipts": false,
+        "portalNotifications": false
+      },
+      "createdAt": "2026-01-22T05:54:26.588Z"
+    }
+  ],
+  "nextCustomerId": 19
+}

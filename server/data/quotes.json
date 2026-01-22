@@ -1,0 +1,83 @@
+{
+  "quotes": [
+    {
+      "id": "1768898663822",
+      "quoteNumber": "QT-000024",
+      "referenceNumber": "",
+      "date": "2026-01-20",
+      "expiryDate": "",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "projectName": "",
+      "subject": "",
+      "placeOfSupply": "",
+      "pdfTemplate": "Standard Template",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "1768892642231",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 1,
+          "unit": "",
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 12,
+          "taxName": "GST12",
+          "amount": 2000
+        }
+      ],
+      "subTotal": 2000,
+      "shippingCharges": 0,
+      "tdsType": "",
+      "tdsAmount": 0,
+      "cgst": 120,
+      "sgst": 120,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2240,
+      "customerNotes": "Looking forward for your business.",
+      "termsAndConditions": "",
+      "status": "CONVERTED",
+      "emailRecipients": [],
+      "createdAt": "2026-01-20T08:44:23.821Z",
+      "updatedAt": "2026-01-20T08:44:46.279Z",
+      "createdBy": "Admin User",
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-20T08:44:23.821Z",
+          "action": "created",
+          "description": "Quote created for ₹2,240",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-20T08:44:46.279Z",
+          "action": "converted",
+          "description": "Converted to Invoice INV-00046",
+          "user": "Admin User",
+          "link": "/invoices/1768898686279"
+        }
+      ],
+      "convertedTo": "invoice"
+    }
+  ],
+  "nextQuoteNumber": 25
+}

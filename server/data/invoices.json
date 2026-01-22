@@ -1,0 +1,818 @@
+{
+  "invoices": [
+    {
+      "id": "1769071987791",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00053",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.6247713538106009",
+          "itemId": "0.6247713538106009",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 10,
+          "unit": "pcs",
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 0,
+          "taxName": "Non-taxable",
+          "amount": 20000
+        }
+      ],
+      "subTotal": 20000,
+      "shippingCharges": 0,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 20000,
+      "amountPaid": 19000,
+      "balanceDue": 1000,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PARTIALLY_PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T08:53:07.791Z",
+      "updatedAt": "2026-01-22T09:00:28.207Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "1769072428207",
+          "date": "2026-01-22T09:00:00.000Z",
+          "amount": 19000,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": ""
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T08:53:07.791Z",
+          "action": "created",
+          "description": "Invoice created for ₹20,000",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-22T09:00:28.207Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹19,000 recorded",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769071845840",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00052",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.37052412290224834",
+          "itemId": "0.37052412290224834",
+          "name": "Laptop",
+          "description": "ok ",
+          "quantity": 10,
+          "unit": "pcs",
+          "rate": 15900,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 28620,
+          "taxName": "GST18",
+          "amount": 187620
+        }
+      ],
+      "subTotal": 159000,
+      "shippingCharges": 0,
+      "cgst": 14310,
+      "sgst": 14310,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 187620,
+      "amountPaid": 0,
+      "balanceDue": 187620,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PENDING",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T08:50:45.840Z",
+      "updatedAt": "2026-01-22T08:50:45.840Z",
+      "createdBy": "Admin User",
+      "payments": [],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T08:50:45.840Z",
+          "action": "created",
+          "description": "Invoice created for ₹1,87,620",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769067372686",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00051",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "customerId": "18",
+      "customerName": "Tom Freddy",
+      "billingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.15503203534204013",
+          "itemId": "0.15503203534204013",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 9,
+          "unit": "pcs",
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 3240,
+          "taxName": "GST18",
+          "amount": 21240
+        }
+      ],
+      "subTotal": 18000,
+      "shippingCharges": 0,
+      "cgst": 1620,
+      "sgst": 1620,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 21240,
+      "amountPaid": 5026,
+      "balanceDue": 16214,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PARTIALLY_PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T07:36:12.686Z",
+      "updatedAt": "2026-01-22T07:54:56.716Z",
+      "createdBy": "Admin User",
+      "payments": [],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T07:36:12.686Z",
+          "action": "created",
+          "description": "Invoice created for ₹21,240",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-22T07:54:56.716Z",
+          "action": "credits_applied",
+          "description": "Credits of ₹5,026 applied from 3 source(s)",
+          "user": "Admin User"
+        }
+      ],
+      "creditsApplied": [
+        {
+          "id": "ca-1769068496746-0c10ojz7q",
+          "sourceId": "1769061611832",
+          "sourceType": "credit_note",
+          "sourceNumber": "CN-00020",
+          "amount": 2006,
+          "appliedDate": "2026-01-22T07:54:56.716Z",
+          "appliedBy": "Admin User"
+        },
+        {
+          "id": "ca-1769068496746-2dykleawu",
+          "sourceId": "pr-1769061456177",
+          "sourceType": "payment",
+          "sourceNumber": "75",
+          "amount": 3000,
+          "appliedDate": "2026-01-22T07:54:56.716Z",
+          "appliedBy": "Admin User"
+        },
+        {
+          "id": "ca-1769068496746-qjvkroil6",
+          "sourceId": "pr-1769062640686",
+          "sourceType": "payment",
+          "sourceNumber": "76",
+          "amount": 20,
+          "appliedDate": "2026-01-22T07:54:56.716Z",
+          "appliedBy": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769062613290",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00050",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "customerId": "18",
+      "customerName": "Tom Freddy",
+      "billingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "afshjd",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.7901863169667006",
+          "itemId": "0.7901863169667006",
+          "name": "Keyboard",
+          "description": "keyboard at 3k",
+          "quantity": 3,
+          "unit": "pcs",
+          "rate": 3000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 1080,
+          "taxName": "GST12",
+          "amount": 10080
+        }
+      ],
+      "subTotal": 9000,
+      "shippingCharges": 0,
+      "cgst": 540,
+      "sgst": 540,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 10080,
+      "amountPaid": 10080,
+      "balanceDue": 0,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T06:16:53.290Z",
+      "updatedAt": "2026-01-22T06:17:20.684Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "1769062640684",
+          "date": "2026-01-22T06:16:00.000Z",
+          "amount": 10100,
+          "paymentMode": "upi",
+          "reference": "",
+          "notes": ""
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T06:16:53.290Z",
+          "action": "created",
+          "description": "Invoice created for ₹10,080",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-22T06:17:20.684Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹10,100 recorded",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1769061348023",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00049",
+      "referenceNumber": "",
+      "date": "2026-01-22",
+      "dueDate": "2026-02-21",
+      "customerId": "18",
+      "customerName": "Tom Freddy",
+      "billingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "603 B Wing, ram Galaxy near Dattanagar Chowk Aambegaoun bk",
+        "city": "PUNE",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "Sujay",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.262079200415814",
+          "itemId": "0.262079200415814",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 1,
+          "unit": "pcs",
+          "rate": 2000,
+          "discount": 300,
+          "discountType": "flat",
+          "tax": 306,
+          "taxName": "GST18",
+          "amount": 2006
+        }
+      ],
+      "subTotal": 1700,
+      "shippingCharges": 0,
+      "cgst": 153,
+      "sgst": 153,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2006,
+      "amountPaid": 3000,
+      "balanceDue": 0,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-22T05:55:48.023Z",
+      "updatedAt": "2026-01-22T05:56:14.548Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "1769061374548",
+          "date": "2026-01-22T05:55:00.000Z",
+          "amount": 3000,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": ""
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-22T05:55:48.023Z",
+          "action": "created",
+          "description": "Invoice created for ₹2,006",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-22T05:56:14.548Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹3,000 recorded",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1768986675840",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00048",
+      "referenceNumber": "",
+      "date": "2026-01-21",
+      "dueDate": "2026-02-20",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "Sujay",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.1222970440863893",
+          "itemId": "0.1222970440863893",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 10,
+          "unit": "pcs",
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 3600,
+          "taxName": "GST18",
+          "amount": 23600
+        }
+      ],
+      "subTotal": 20000,
+      "shippingCharges": 0,
+      "cgst": 1800,
+      "sgst": 1800,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 23600,
+      "amountPaid": 23600,
+      "balanceDue": 0,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-21T09:11:15.840Z",
+      "updatedAt": "2026-01-21T09:54:24.981Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "pr-1768989264981",
+          "date": "2026-01-21",
+          "amount": 23600,
+          "paymentMode": "Bank Transfer",
+          "reference": "",
+          "notes": ""
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T09:11:15.840Z",
+          "action": "created",
+          "description": "Invoice created for ₹23,600",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1768971800406",
+      "organizationId": "1",
+      "invoiceNumber": "INV-00047",
+      "referenceNumber": "",
+      "date": "2026-01-21",
+      "dueDate": "2026-02-20",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "placeOfSupply": "27 - Maharashtra",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "0.13422074240325066",
+          "itemId": "0.13422074240325066",
+          "name": "Keyboard",
+          "description": "keyboard at 3k",
+          "quantity": 1,
+          "unit": "pcs",
+          "rate": 3000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 360,
+          "taxName": "GST12",
+          "amount": 3360
+        }
+      ],
+      "subTotal": 3000,
+      "shippingCharges": 0,
+      "cgst": 180,
+      "sgst": 180,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 3360,
+      "amountPaid": 3360,
+      "balanceDue": 0,
+      "customerNotes": "",
+      "termsAndConditions": "",
+      "status": "PAID",
+      "sourceType": null,
+      "sourceId": null,
+      "sourceNumber": null,
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-21T05:03:20.406Z",
+      "updatedAt": "2026-01-21T05:05:18.683Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "1768971887512",
+          "date": "2026-01-21T05:04:00.000Z",
+          "amount": 3360,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": "Original amount: ₹4000. ₹640 converted to Credit Note."
+        },
+        {
+          "id": "1768971918683",
+          "date": "2026-01-21T05:05:00.000Z",
+          "amount": 0,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": "Original amount: ₹5000. ₹5000 converted to Credit Note."
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-21T05:03:20.406Z",
+          "action": "created",
+          "description": "Invoice created for ₹3,360",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-21T05:04:47.512Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹3,360 recorded. Excess ₹640 converted to Credit Note.",
+          "user": "Admin User"
+        },
+        {
+          "id": "3",
+          "timestamp": "2026-01-21T05:05:18.683Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹0 recorded. Excess ₹5,000 converted to Credit Note.",
+          "user": "Admin User"
+        }
+      ]
+    },
+    {
+      "id": "1768898686279",
+      "invoiceNumber": "INV-00046",
+      "referenceNumber": "",
+      "date": "2026-01-20",
+      "dueDate": "2026-02-19",
+      "customerId": "17",
+      "customerName": "Jagtap pvrt limited",
+      "billingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "shippingAddress": {
+        "street": "flat No. 605, B wing ,Ganesh Galaxy, Dattangar, Aambegaoun, pune.",
+        "city": "pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "pincode": "411046"
+      },
+      "salesperson": "",
+      "placeOfSupply": "",
+      "paymentTerms": "Net 30",
+      "items": [
+        {
+          "id": "1",
+          "itemId": "1768892642231",
+          "name": "mouse",
+          "description": "best price",
+          "quantity": 1,
+          "unit": "",
+          "rate": 2000,
+          "discount": 0,
+          "discountType": "percentage",
+          "tax": 12,
+          "taxName": "GST12",
+          "amount": 2000
+        }
+      ],
+      "subTotal": 2000,
+      "shippingCharges": 0,
+      "cgst": 120,
+      "sgst": 120,
+      "igst": 0,
+      "adjustment": 0,
+      "total": 2240,
+      "amountPaid": 2240,
+      "balanceDue": 0,
+      "customerNotes": "Looking forward for your business.",
+      "termsAndConditions": "",
+      "status": "PAID",
+      "sourceType": "quote",
+      "sourceId": "1768898663822",
+      "sourceNumber": "QT-000024",
+      "pdfTemplate": "Standard Template",
+      "createdAt": "2026-01-20T08:44:46.279Z",
+      "updatedAt": "2026-01-21T05:01:52.914Z",
+      "createdBy": "Admin User",
+      "payments": [
+        {
+          "id": "1768898759749",
+          "date": "2026-01-20T08:45:00.000Z",
+          "amount": 1000,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": ""
+        },
+        {
+          "id": "pr-1768900022695",
+          "date": "2026-01-20",
+          "amount": 240,
+          "paymentMode": "Bank Transfer",
+          "reference": "",
+          "notes": ""
+        },
+        {
+          "id": "1768900616828",
+          "date": "2026-01-20T09:16:00.000Z",
+          "amount": 500,
+          "paymentMode": "bank_transfer",
+          "reference": "",
+          "notes": ""
+        },
+        {
+          "id": "1768909185318",
+          "date": "2026-01-20T11:39:00.000Z",
+          "amount": 500,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": ""
+        },
+        {
+          "id": "1768969303752",
+          "date": "2026-01-21T04:21:00.000Z",
+          "amount": 5000,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": ""
+        },
+        {
+          "id": "1768970922755",
+          "date": "2026-01-21",
+          "amount": -5000,
+          "paymentMode": "cash",
+          "reference": "REF-TEST-INV-OVERPAY-V2",
+          "notes": "Original amount: ₹1000. ₹6000 converted to Credit Note."
+        },
+        {
+          "id": "1768971076963",
+          "date": "2026-01-21",
+          "amount": 0,
+          "paymentMode": "cash",
+          "reference": "REF-TEST-INV-V4",
+          "notes": "Original amount: ₹1000. ₹1000 converted to Credit Note."
+        },
+        {
+          "id": "1768971712915",
+          "date": "2026-01-21T05:01:00.000Z",
+          "amount": 0,
+          "paymentMode": "cash",
+          "reference": "",
+          "notes": "Original amount: ₹12345. ₹12345 converted to Credit Note."
+        }
+      ],
+      "activityLogs": [
+        {
+          "id": "1",
+          "timestamp": "2026-01-20T08:44:46.279Z",
+          "action": "created",
+          "description": "Invoice created from Quote QT-000024",
+          "user": "Admin User"
+        },
+        {
+          "id": "2",
+          "timestamp": "2026-01-20T08:45:59.749Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹1,000 recorded",
+          "user": "Admin User"
+        },
+        {
+          "id": "3",
+          "timestamp": "2026-01-20T09:16:56.828Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹500 recorded",
+          "user": "Admin User"
+        },
+        {
+          "id": "4",
+          "timestamp": "2026-01-20T11:39:45.318Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹500 recorded",
+          "user": "Admin User"
+        },
+        {
+          "id": "5",
+          "timestamp": "2026-01-21T04:21:43.752Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹5,000 recorded",
+          "user": "Admin User"
+        },
+        {
+          "id": "6",
+          "timestamp": "2026-01-21T04:48:42.755Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹-5,000 recorded. Excess ₹6,000 converted to Credit Note.",
+          "user": "Admin User"
+        },
+        {
+          "id": "7",
+          "timestamp": "2026-01-21T04:51:16.963Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹0 recorded. Excess ₹1,000 converted to Credit Note.",
+          "user": "Admin User"
+        },
+        {
+          "id": "8",
+          "timestamp": "2026-01-21T05:01:52.914Z",
+          "action": "payment_recorded",
+          "description": "Payment of ₹0 recorded. Excess ₹12,345 converted to Credit Note.",
+          "user": "Admin User"
+        }
+      ]
+    }
+  ],
+  "nextInvoiceNumber": 54
+}
